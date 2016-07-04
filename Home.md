@@ -1,0 +1,2 @@
+
+Rodents, like Rats mice are a nuisance, they are not a big threat to humans. But If we ignore their presence in our surroundings, it may lead to a serious issue with human beings. It is better to take Precautions and to take proper action against Rodents by Contacting to Professional [Exterminator Sacramento CA](http://californiarodentcontrol.com/) or by Taking few tips from them.
